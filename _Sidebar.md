@@ -1,1 +1,7 @@
 # Wuu PHP
+* Módulos
+	* <a href="https://github.com/wuster-me/wuuPHP/wiki/Modules#conceito-de-m%C3%B3dulos" >Conceito de módulos</a>
+	* <a href="https://github.com/wuster-me/wuuPHP/wiki/Modules#criando-um-m%C3%B3dulo">Criando um módulo</a>
+		* Arquivo **.class.php*
+		* Arquivo **.init.php*
+		* Arquivo **.routes.php*
