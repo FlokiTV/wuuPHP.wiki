@@ -6,3 +6,4 @@
 		* <a href="https://github.com/wuster-me/wuuPHP/wiki/Modules#classphp">Arquivo **.class.php*</a>
 		* <a href="https://github.com/wuster-me/wuuPHP/wiki/Modules#initphp">Arquivo **.init.php*</a>
 		* <a href="https://github.com/wuster-me/wuuPHP/wiki/Modules#routesphp">Arquivo **.routes.php*</a>
+* <a href="https://github.com/wuster-me/wuuPHP/wiki/Router">Sistema de rotas</a>
